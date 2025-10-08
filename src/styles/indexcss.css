@@ -1,0 +1,109 @@
+body {
+  background: #121212;
+  color: #ddd;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 40px 20px;
+  display: flex;
+  justify-content: center;
+}
+
+.cv-wrapper {
+  max-width: 600px;
+  width: 100%;
+  background: #1e1e1e;
+  border-radius: 12px;
+  box-shadow: 0 0 15px #000000cc;
+  padding: 30px;
+  text-align: center;
+}
+
+.profile-pic {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  border: 3px solid #88c0d0;
+  box-shadow: 0 0 10px #88c0d0aa;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.name {
+  font-size: 2.6rem;
+  color: #81a1c1;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #282828;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px #000000aa;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 90%;
+  text-align: center;
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 8px 12px #505050cc;
+}
+
+h2 {
+  color: #8fbcbb;
+  font-size: 1.6rem;
+  margin-bottom: 14px;
+  border-bottom: 2px solid #3b4252;
+  padding-bottom: 6px;
+}
+
+p, li {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: #d8dee9;
+}
+
+ul {
+  padding-left: 20px;
+  list-style: none;
+  text-align: left;
+}
+
+a {
+  color: #88c0d0;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.socials {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+}
+
+.socials li {
+  margin-bottom: 12px;
+}
+
+.socials a {
+  color: #88c0d0;
+  text-decoration: none;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.socials a:hover {
+  text-decoration: underline;
+}
+
+.social-icon {
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  fill: currentColor;
+}
